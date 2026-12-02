@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Fornecedor | Direcional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-direcional-blue { background-color: #004691; }
+        .text-direcional-blue { color: #004691; }
+        .border-direcional-blue { border-color: #004691; }
+        .gradient-overlay {
+            background: linear-gradient(90deg, rgba(0, 70, 145, 0.95) 0%, rgba(0, 70, 145, 0.7) 50%, rgba(0, 70, 145, 0) 100%);
+        }
+        .btn-hover { transition: all 0.3s ease; }
+        .btn-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center">
+                <!-- Logo Direcional -->
+                <a href="https://www.direcional.com.br/" class="text-2xl font-extrabold tracking-tighter text-direcional-blue">DIRECIONAL</a>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="https://www.direcional.com.br/" class="hover:text-direcional-blue transition-colors">Início</a>
+            </nav>
+            <button class="md:hidden p-2" data-lucide="menu"></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/4484073/pexels-photo-4484073.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
+                 alt="Equipe de logística em armazém" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 gradient-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid lg:grid-cols-2 gap-12 items-center">
+            <div class="text-white space-y-8">
+                <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">
+                    <i data-lucide="smartphone" class="w-3 h-3"></i>
+                    Novo Aplicativo Disponível
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight">
+                    Gestão na palma da <span class="text-blue-300">sua mão.</span>
+                </h1>
+                <p class="text-lg text-blue-100 max-w-xl leading-relaxed">
+                    Otimize seus processos, acompanhe pedidos e gerencie entregas em tempo real. Baixe agora o App Direcional Fornecedores e transforme sua operação logística.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <!-- Botão Download Android -->
+                     <a href="#" class="btn-hover flex items-center justify-center gap-3 bg-direcional-blue text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-blue-800 transition-all">
+                         <i data-lucide="download" class="w-6 h-6"></i>
+                         Baixar Aplicativo
+                     </a>
+                <div class="flex items-center gap-4 pt-8 text-sm text-blue-200">
+                    <div class="flex -space-x-3">
+                        <img class="w-10 h-10 rounded-full border-2 border-direcional-blue" src="https://images.pexels.com/photos/6169652/pexels-photo-6169652.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="User">
+                        <img class="w-10 h-10 rounded-full border-2 border-direcional-blue" src="https://images.pexels.com/photos/7018682/pexels-photo-7018682.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="User">
+                        <img class="w-10 h-10 rounded-full border-2 border-direcional-blue" src="https://images.pexels.com/photos/7018661/pexels-photo-7018661.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="User">
+                    </div>
+                    <p>Junte-se a mais de <span class="font-bold text-white">1.200 fornecedores</span> ativos</p>
+                </div>
+            </div>
+
+            <!-- App Mockup Visual -->
+            <div class="hidden lg:flex justify-center relative">
+                <div class="relative w-[320px] h-[640px] bg-slate-900 rounded-[3rem] border-[8px] border-slate-800 shadow-2xl overflow-hidden">
+                    <!-- Screen Content -->
+                    <div class="bg-white h-full w-full flex flex-col">
+                        <div class="bg-direcional-blue p-6 pt-12 text-white">
+                            <div class="flex justify-between items-center mb-6">
+                                <span class="font-bold">Direcional</span>
+                                <i data-lucide="bell" class="w-5 h-5"></i>
+                            </div>
+                            <p class="text-xs opacity-80">Bem-vindo,</p>
+                            <h3 class="text-xl font-bold">Fornecedor Parceiro</h3>
+                        </div>
+                        <div class="p-4 space-y-4">
+                            <div class="bg-slate-100 p-4 rounded-xl flex items-center gap-4">
+                                <div class="bg-blue-100 p-2 rounded-lg text-direcional-blue"><i data-lucide="package" class="w-5 h-5"></i></div>
+                                <div>
+                                    <p class="text-xs text-slate-500">Pedidos Pendentes</p>
+                                    <p class="font-bold">12 Entregas</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-100 p-4 rounded-xl flex items-center gap-4">
+                                <div class="bg-green-100 p-2 rounded-lg text-green-600"><i data-lucide="check-circle" class="w-5 h-5"></i></div>
+                                <div>
+                                    <p class="text-xs text-slate-500">Pagamentos</p>
+                                    <p class="font-bold">R$ 14.250,00</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-100 p-4 rounded-xl flex items-center gap-4">
+                                <div class="bg-orange-100 p-2 rounded-lg text-orange-600"><i data-lucide="truck" class="w-5 h-5"></i></div>
+                                <div>
+                                    <p class="text-xs text-slate-500">Em Trânsito</p>
+                                    <p class="font-bold">3 Cargas</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-auto p-6 border-t border-slate-100 flex justify-around text-slate-400">
+                            <i data-lucide="home" class="w-6 h-6 text-direcional-blue"></i>
+                            <i data-lucide="list" class="w-6 h-6"></i>
+                            <i data-lucide="user" class="w-6 h-6"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative elements -->
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-blue-500/20 blur-3xl rounded-full"></div>
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-blue-400/20 blur-3xl rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Tudo o que você precisa para operar com eficiência</h2>
+                <p class="text-slate-600">Elimine a burocracia e o uso de planilhas manuais. Centralize toda a comunicação com a Direcional em um único lugar.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-direcional-blue transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center text-direcional-blue mb-6 group-hover:bg-direcional-blue group-hover:text-white transition-colors">
+                        <i data-lucide="clipboard-list" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Gestão de Pedidos</h3>
+                    <p class="text-slate-600 leading-relaxed">Receba notificações instantâneas de novos pedidos e confirme a disponibilidade de estoque com um clique.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-direcional-blue transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center text-direcional-blue mb-6 group-hover:bg-direcional-blue group-hover:text-white transition-colors">
+                        <i data-lucide="map-pin" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Rastreio de Cargas</h3>
+                    <p class="text-slate-600 leading-relaxed">Acompanhe a rota de entrega e informe a previsão de chegada automaticamente para a obra.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-direcional-blue transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center text-direcional-blue mb-6 group-hover:bg-direcional-blue group-hover:text-white transition-colors">
+                        <i data-lucide="credit-card" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Financeiro Integrado</h3>
+                    <p class="text-slate-600 leading-relaxed">Consulte notas fiscais, status de pagamentos e histórico de faturamento de forma transparente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-direcional-blue relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-10">
+            <img src="https://images.pexels.com/photos/36398150/pexels-photo-36398150.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" class="w-full h-full object-cover" alt="Logística">
+        </div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-8">Pronto para modernizar sua parceria?</h2>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                 <a href="#" class="btn-hover bg-white text-direcional-blue px-10 py-4 rounded-2xl font-bold text-lg">Baixar Aplicativo</a>
+                <a href="#" class="btn-hover bg-transparent text-white border border-white/30 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-white/10">Falar com Suporte</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-900 text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+             <div class="text-2xl font-extrabold tracking-tighter text-white">DIRECIONAL</div>
+            <p class="text-sm">© 2026 Direcional Engenharia. Todos os direitos reservados.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
